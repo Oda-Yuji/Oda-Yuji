@@ -30,11 +30,12 @@ I have just recently graduated from Etec Professor Camargo Aranha, having comple
 <div style="display: flex">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="60" height="60"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="60" height="60"/> 
-  <br><br>
 </div>
+
+<br><br>
 
 <p align="center">
   <a href="https://github.com/Oda-Yuji">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oda-Yuji&layout=compact&langs_count=7&theme=dracula" width="600"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oda-Yuji&layout=compact&langs_count=7&theme=dracula" width="400"/>
   </a>
 </p>
