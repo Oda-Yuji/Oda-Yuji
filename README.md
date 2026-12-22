@@ -35,9 +35,6 @@ I have just recently graduated from Etec Professor Camargo Aranha, having comple
 
 <p align="center">
   <a href="https://github.com/Oda-Yuji">
-    <img src="https://github-readme-stats.vercel.app/api?username=Oda-Yuji&show_icons=true&theme=dracula" width="400"/>
-  </a> 
-  <a href="https://github.com/Oda-Yuji">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oda-Yuji&layout=compact&langs_count=7&theme=dracula" width="400"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oda-Yuji&layout=compact&langs_count=7&theme=dracula" width="600"/>
   </a>
 </p>
